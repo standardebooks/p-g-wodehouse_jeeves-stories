@@ -103,8 +103,9 @@
 		<dc:contributor id="transcriber-2">Martin Pettit</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Pettit, Martin</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Suzanne L. Shell</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Shell, Suzanne L.</meta>
+		<dc:contributor id="transcriber-3">Suzanne Shell</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Shell, Suzanne</meta>
+		<meta property="schema:alternateName" refines="#transcriber-3">Suzanne L. Shell</meta>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-4">Charles Franks</dc:contributor>
 		<meta property="file-as" refines="#transcriber-4">Franks, Charles</meta>
